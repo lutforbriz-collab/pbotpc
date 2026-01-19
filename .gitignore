@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node/Next.js
+node_modules/
+.next/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Database (Do NOT commit data)
+*.ns1
+*.0
+*.lock
+mongod.log
+mongod.lock
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

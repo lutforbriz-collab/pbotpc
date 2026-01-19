@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+playwright
+beautifulsoup4
+motor
+pydantic
+python-dotenv
+requests
+fuzzywuzzy
+python-levenshtein
+google-generativeai
+fake-useragent
+cloudscraper
+rapidfuzz

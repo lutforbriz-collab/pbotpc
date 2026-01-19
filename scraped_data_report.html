@@ -1,0 +1,1312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scraped Data Report</title>
+    <!-- DataTables CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/2.4.2/css/buttons.dataTables.min.css">
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 20px; background: #f0f2f5; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { margin-top: 0; color: #333; }
+        
+        /* Excel-like Grid Styling */
+        table.dataTable { border-collapse: collapse; width: 100%; }
+        table.dataTable th { background-color: #f8f9fa; border-bottom: 2px solid #dee2e6; color: #495057; font-weight: 600; }
+        table.dataTable td { border-bottom: 1px solid #eff2f5; font-size: 14px; color: #212529; }
+        table.dataTable tr:hover td { background-color: #f1f3f5; }
+        
+        .badge { padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+        .badge-startech { background: #ffebee; color: #c62828; }
+        .badge-ryans { background: #e3f2fd; color: #1565c0; }
+        
+        .price { font-family: 'Consolas', monospace; font-weight: bold; color: #2e7d32; }
+        
+        .specs-cell { font-size: 12px; color: #666; max-width: 400px; white-space: normal; }
+        b { color: #000; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Scraped Products Dump</h1>
+        <p>Generated on: 2026-01-20 02:09:24 | Total Items: 134</p>
+        
+        <table id="productsTable" class="display" style="width:100%">
+            <thead>
+                <tr>
+                    <th>Source</th>
+                    <th>Image</th>
+                    <th>Title</th>
+                    <th>Price</th>
+                    <th>Deep Specs (Raw)</th>
+                    <th>Link</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15amn8-arctic-grey/ideapad-slim-3-15amn8-arctic-grey-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15AMN8 Ryzen 3 7320U 15.6" FHD Laptop</td>
+            <td class="price">52,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 3 7320U (4C / 8T, 2.4 / 4.1GHz, 2MB L2 / 4MB L3), RAM: 8GB LPDDR5-5500, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.6" FHD (1920x1080) TN 250nits Anti-glare, Features: Privacy Shutter, Wi-Fi 6, Type-C, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 3 7320U<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: 2.4 / 4.1GHz<br/><b>&bull;</b> Processor Core: 4C<br/><b>&bull;</b> Processor Thread: 8T<br/><b>&bull;</b> CPU Cache: 2MB L2 / 4MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.6"<br/><b>&bull;</b> Display Type: TN<br/><b>&bull;</b> Display Resolution: FHD (1920x1080)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 250nits Anti-glare<br/><b>&bull;</b> RAM: 8GB Soldered<br/><b>&bull;</b> RAM Type: LPDDR5<br/><b>&bull;</b> Bus Speed: 5500MHz<br/><b>&bull;</b> Total RAM Slot: Memory soldered to system board, no slots, dual-channel<br/><b>&bull;</b> Max RAM Capacity: 8GB soldered memory, not upgradable<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe SSD<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: One M.2 PCIe 3.0 x2 slot<br/><b>&bull;</b> Storage Upgrade: One drive, up to 1TB M.2 2242 SSD<br/><b>&bull;</b> Graphics Model: AMD Radeon 610M Graphics<br/><b>&bull;</b> Graphics Memory: Integrated<br/><b>&bull;</b> Graphics Type: Shared<br/><b>&bull;</b> Keyboard Type: Non-backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 69 x 104 mm (2.72 x 4.09 inches)<br/><b>&bull;</b> WebCam: HD 720p with Privacy Shutter<br/><b>&bull;</b> Speaker: User-facing stereo speakers, 1.5W x2<br/><b>&bull;</b> Microphone: 2x, Array Microphone<br/><b>&bull;</b> Audio Features: Optimized with Dolby AudioAudio Chip: High Definition (HD) Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB 3.2 Gen 1<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C 3.2 Gen 1 (support data transfer, Power Delivery and DisplayPort 1.2)<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone/microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.2<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Firmware TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Free DOS<br/><b>&bull;</b> Battery Capacity: 47Wh<br/><b>&bull;</b> Adapter Type: 65W Round Tip (3-pin)<br/><b>&bull;</b> Color: Arctic Grey<br/><b>&bull;</b> Dimensions: 359.3 x 235 x 17.9 mm (14.15 x 9.25 x 0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.62 kg (3.57 lbs)<br/><b>&bull;</b> Body Material: Case Material: PC-ABS (Top), PC-ABS (Bottom)Surface Treatment: IMR (In-Mold Decoration by Roller)<br/><b>&bull;</b> Other Features: Green Certifications:ErP Lot 6/26RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)Other Certifications: TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2-year Warranty (Battery & Adapter 1 Year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15amn8-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15amn8/ideapad-slim-3-15amn8-0001-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15AMN8 Ryzen 3 7320U 15.6" FHD Laptop Abyss Blue</td>
+            <td class="price">52,000৳</td>
+            <td class="specs-cell">Processor:  AMD Ryzen 3 7320U (4C / 8T, 2.4 / 4.1GHz, 2MB L2 / 4MB L3), Ram: 8GB LPDDR5-5500, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.6" FHD (1920x1080) TN 250nits Anti-glare, Features: Privacy Shutter, Wi-Fi 6, Type-C, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 3 7320U<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.1GHz<br/><b>&bull;</b> Processor Core: 4<br/><b>&bull;</b> Processor Thread: 8<br/><b>&bull;</b> CPU Cache: L1 Cache: 256KBL2 Cache: 2MBL3 Cache: 4MB<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.6 Inch<br/><b>&bull;</b> Display Type: TN<br/><b>&bull;</b> Display Resolution: FHD (1920×1080)<br/><b>&bull;</b> Touch Screen: No<br/><b>&bull;</b> Display Features: 250nits Anti-glare<br/><b>&bull;</b> RAM: 8GB Soldered<br/><b>&bull;</b> RAM Type: LPDDR5<br/><b>&bull;</b> Removable: not upgradable<br/><b>&bull;</b> Bus Speed: 5500MHz<br/><b>&bull;</b> Total RAM Slot: 1<br/><b>&bull;</b> Max RAM Capacity: 8GB<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Graphics Model: AMD Radeon 610M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> Keyboard Features: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 69 x 104 mm (2.72 x 4.09 inches)<br/><b>&bull;</b> TouchPad: Yes<br/><b>&bull;</b> WebCam: 720p Webcam<br/><b>&bull;</b> Speaker: 1.5W x2 Stereo<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: SD Card Reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB 3.2 Gen 1<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C 3.2 Gen 1 (support data transfer, Power Delivery and DisplayPort 1.2)<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.2<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: FW TPM 2.0<br/><b>&bull;</b> Operating System: Free Dos<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 47Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Abyss Blue<br/><b>&bull;</b> Dimensions: 359.3 x 235 x 17.9 mm (14.15 x 9.25 x 0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.62 kg (3.57 lbs)<br/><b>&bull;</b> Body Material: PC-ABS (Top), PC-ABS (Bottom)<br/><b>&bull;</b> Other Features: MIL-STD-810H military test passed (21 test items)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15amn8-laptop-abyss-blue" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14amn8-abyss-blue/ideapad-slim-3-14amn8-abyss-blue-001-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14AMN8 Ryzen 3 7320U 14" FHD Laptop</td>
+            <td class="price">52,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 3 7320U (4C / 8T, 2.4 / 4.1GHz, 2MB L2 / 4MB L3), Ram: 8GB LPDDR5-5500, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 14" FHD (1920x1080) IPS 300nits Anti-glare, Features: Privacy Shutter, Wi-Fi 6, Type-C, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 3 7320U<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.1GHz<br/><b>&bull;</b> Processor Core: 4<br/><b>&bull;</b> Processor Thread: 8<br/><b>&bull;</b> CPU Cache: L1 Cache: 256KBL2 Cache: 2MBL3 Cache: 4MB<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14 Inch<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: FHD (1920×1080)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 300nits Anti-glare87% AAR (active area ratio)<br/><b>&bull;</b> RAM: 8GB Soldered<br/><b>&bull;</b> RAM Type: LPDDR5<br/><b>&bull;</b> Removable: not upgradable<br/><b>&bull;</b> Bus Speed: 5500MHz<br/><b>&bull;</b> Total RAM Slot: 1<br/><b>&bull;</b> Max RAM Capacity: 8GB<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Graphics Model: AMD Radeon 610M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 69 x 104 mm (2.72 x 4.09 inches)<br/><b>&bull;</b> WebCam: 720p Webcam<br/><b>&bull;</b> Speaker: 1.5W x2 User-facing stereo speakers<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: SD Card Reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB 3.2 Gen 1<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C 3.2 Gen 1 (support data transfer, Power Delivery and DisplayPort 1.2)<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.2<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Firmware TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Free Dos<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 47Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Abyss Blue<br/><b>&bull;</b> Dimensions: 324.3 x 213.8 x 17.9 mm (12.77 x 8.42 x 0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.37 kg (3.02 lbs)<br/><b>&bull;</b> Body Material: PC-ABS (Top), PC-ABS (Bottom)<br/><b>&bull;</b> Other Features: MIL-STD-810H military test passed (21 test items)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14amn8-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-5-13arp10/ideapad-slim-5-13arp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 5 13ARP10 Ryzen 7 7735HS 13.3" WUXGA Laptop</td>
+            <td class="price">95,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 7 7735HS (8C / 16T, Up to 4.75GHz), RAM: 16GB LPDDR5x 6400MHz; Storage: 512GB SSD, Display: 13.3" WUXGA (1920x1200) IPS 400 nits Anti-glare, Features: Backlit Keyboard, MIL-STD-810H Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 7 7735HS<br/><b>&bull;</b> Processor Frequency: 3.2 GHz up to 4.75GHz<br/><b>&bull;</b> Processor Core: 8C<br/><b>&bull;</b> Processor Thread: 16T<br/><b>&bull;</b> CPU Cache: L2 Cache: 4MBL3 Cache: 16MB<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 13.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 400nits Anti-glare, 100% sRGB<br/><b>&bull;</b> RAM: 16GB Soldered<br/><b>&bull;</b> RAM Type: LPDDR5x<br/><b>&bull;</b> Bus Speed: 6400Mhz<br/><b>&bull;</b> Max RAM Capacity: not upgradable<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: One drive, up to 1TB M.2 2242 SSDOne M.2 2280 PCIe® 4.0 x4 slot<br/><b>&bull;</b> Graphics Model: Integrated AMD Radeon 680M Graphics<br/><b>&bull;</b> Graphics Type: Shared<br/><b>&bull;</b> Keyboard Type: Backlit Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar® surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2, optimized with Dolby Audio<br/><b>&bull;</b> Microphone: 2x, Array<br/><b>&bull;</b> Audio Features: High Definition (HD) Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x microSD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 2.1, up to 4K/60Hz<br/><b>&bull;</b> USB 3 Port: 1x USB-A (USB 5Gbps / USB 3.2 Gen 1)1x USB-A (USB 5Gbps / USB 3.2 Gen 1), Always On<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 2x USB-C (USB 10Gbps / USB 3.2 Gen 2), with USB PD 3.0 and DisplayPort 1.4<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone/microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: BT5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: IR with Privacy Shutter, ToF Sensor<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Capacity: 54.7Wh<br/><b>&bull;</b> Adapter Type: 65W USB-C Slim (Wall-mount)<br/><b>&bull;</b> Color: Cloud Grey<br/><b>&bull;</b> Dimensions: 295.58 x 206.95 x 14.3 mm (11.64 x 8.15 x 0.56 inches)<br/><b>&bull;</b> Weight: Around 1.15 kg (2.54 lbs)<br/><b>&bull;</b> Body Material: Aluminium (Top), Aluminium (Bottom)<br/><b>&bull;</b> Other Features: MIL-STD-810H military test passed (21 test items)IR camera for Windows Hello (facial recognition)<br/><b>&bull;</b> Warranty Details: 2-year Warranty (Battery & Adapter 1 Year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-5-13arp10-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15ahp10/ideapad-slim-3-15ahp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15AHP10 Ryzen 5 8640HS 15.3" WUXGA AI Integrated Laptop</td>
+            <td class="price">87,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 8640HS (6C / 12T, 3.5 / 4.9GHz, 16MB L3), RAM: 24GB DDR5 5600MHz; Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.3" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, 60Hz, Features: Backlit Keyboard, Privacy Shutter, Wi-Fi 6, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 8640HS<br/><b>&bull;</b> Generation: 8000 Series<br/><b>&bull;</b> Processor Frequency: 3.5 / 4.9GHz<br/><b>&bull;</b> Processor Core: 6C<br/><b>&bull;</b> Processor Thread: 12T<br/><b>&bull;</b> CPU Cache: 6MB L2 / 16MB L3<br/><b>&bull;</b> NPU: Integrated AMD Ryzen AI, up to 16 TOPS<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC<br/><b>&bull;</b> RAM: 8GB Soldered DDR5-5600 + 16GB SODIMM DDR5-5600<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Bus Speed: 5600 MHz<br/><b>&bull;</b> Total RAM Slot: One memory soldered to systemboard, one DDR5 SODIMM slot, dual-channel capable<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-5600 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe SSD<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSD• M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 760M Graphics<br/><b>&bull;</b> Graphics Memory: Integrated<br/><b>&bull;</b> Graphics Type: Shared<br/><b>&bull;</b> Keyboard Type: Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p + IR with Privacy Shutter<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x, Array Microphone<br/><b>&bull;</b> Audio Features: Optimized with Dolby AudioAudio Chip: High Definition (HD) Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone/microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W Round Tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 343.4 x 239.5 x 16.9-17.9 mm (13.52 x 9.51 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.59 kg (3.51 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications:ENERGY STAR 9.0EPEAT Gold RegisteredErP Lot 6/26RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)Other Certifications: TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2-year Warranty (Battery & Adapter 1 Year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15ahp10-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14ahp10/ideapad-slim-3-14ahp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14AHP10 Ryzen 5 8640HS 14" WUXGA Laptop</td>
+            <td class="price">90,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 8640HS (6C / 12T, 3.5 / 4.9GHz, 6MB L2 / 16MB L3), Ram: 16GB DDR5-5600, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Backlit Keyboard, Privacy Shutter, Type-C, Wi-Fi 6, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 8640HS<br/><b>&bull;</b> Generation: 8000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.9GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> NPU: Integrated AMD Ryzen AI, up to 16 TOPS<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.1% AAR (active area ratio)<br/><b>&bull;</b> RAM: 24GB (8GB Soldered + 16GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 5600 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 760M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p + IR<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14ahp10-ryzen-5-8640hs-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15arp10/ideapad-slim-3-15arp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15ARP10 Ryzen 7 7735HS 15.3" WUXGA Laptop</td>
+            <td class="price">80,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 7 7735HS (8C / 16T, 3.2 / 4.75GHz, 4MB L2 / 16MB L3), Ram: 16GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.3" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, 60Hz, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 7 7735HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.75GHz<br/><b>&bull;</b> Processor Core: 8<br/><b>&bull;</b> Processor Thread: 16<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 16GB (8GB Soldered + 8GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 680M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 343.4 x 239.5 x 16.9-17.9 mm (13.52 x 9.51 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.59 kg (3.51 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15arp10-ryzen-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-5-14akp10/ideapad-slim-5-14akp10-02-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 5 14AKP10 Ryzen AI 5 330 14" IPS Laptop</td>
+            <td class="price">98,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen AI 5 330 ((4C/8T, Up to 4.5GHz), RAM: 16GB DDR5-5600MHz; Storage: 512GB SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, Features: Backlit Keyboard, MIL-STD-810H, Copilot+ PC<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen AI 5 330<br/><b>&bull;</b> Processor Frequency: 2.0 GHz up to 4.5GHz<br/><b>&bull;</b> Processor Core: 4C<br/><b>&bull;</b> Processor Thread: 8T<br/><b>&bull;</b> CPU Cache: L2 Cache: 4MBL3 Cache: 8MB<br/><b>&bull;</b> NPU: Integrated AMD Ryzen AI, up to 50 TOPS<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC<br/><b>&bull;</b> RAM: 16GB2x 8GB<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Bus Speed: 5600Mhz<br/><b>&bull;</b> Max RAM Capacity: Up to 32GB<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: Up to two drives, 2x M.2 SSD• M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Two M.2 slotsOne M.2 2242 PCIe 4.0 x4 slotOne M.2 2280 PCIe 4.0 x2 slot<br/><b>&bull;</b> Graphics Model: Integrated AMD Radeon 820M Graphics<br/><b>&bull;</b> Graphics Type: Shared<br/><b>&bull;</b> Keyboard Type: Backlit Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2, optimized with Dolby Audio<br/><b>&bull;</b> Microphone: 2x, Array<br/><b>&bull;</b> Audio Features: High Definition (HD) Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x microSD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 2.1, up to 4K/60Hz<br/><b>&bull;</b> USB 3 Port: 1x USB-A (USB 5Gbps / USB 3.2 Gen 1)1x USB-A (USB 5Gbps / USB 3.2 Gen 1), Always On<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 2x USB-C (USB 10Gbps / USB 3.2 Gen 2), with USB PD 3.0 and DisplayPort 1.4<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone/microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 7, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: BT5.4<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: IR with Privacy Shutter, ToF Sensor<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Capacity: 60Wh<br/><b>&bull;</b> Adapter Type: 65W USB-C Slim (Wall-mount)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 313.4 x 222 x 16.9 mm (12.34 x 8.74 x 0.67 inches)<br/><b>&bull;</b> Weight: Around 1.47 kg (3.24 lbs)<br/><b>&bull;</b> Body Material: Aluminium (Top), Aluminium (Bottom)<br/><b>&bull;</b> Other Features: MIL-STD-810H military test passed (21 test items)Copilot+ PC<br/><b>&bull;</b> Warranty Details: 2-year Warranty (Battery & Adapter 1 Year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-5-14akp10-ryzen-ai-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14arp10-luna-grey/ideapad-slim-3-14arp10-luna-grey-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14ARP10 Ryzen 5 7535HS 14" WUXGA Laptop</td>
+            <td class="price">69,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 7535HS (6C / 12T, 3.3 / 4.55GHz, 3MB L2 / 16MB L3), Ram: 8GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 7535HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.55GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 8GB<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 660M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ENERGY STAR 9.0, EPEAT Gold Registered, ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14arp10-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14arp10/ideapad-slim-3-14arp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14ARP10 Ryzen 5 7535HS 14" WUXGA Laptop Cosmic Blue</td>
+            <td class="price">69,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 7535HS (6C / 12T, 3.3 / 4.55GHz, 3MB L2 / 16MB L3), Ram: 8GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 7535HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.55GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 8GB<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 660M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Cosmic Blue<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ENERGY STAR 9.0, EPEAT Gold Registered, ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14arp10-laptop-cosmic-blue" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15arp10/ideapad-slim-3-15arp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15ARP10 Ryzen 5 7535HS 15.3" WUXGA Laptop</td>
+            <td class="price">73,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 7535HS (6C / 12T, 3.3 / 4.55GHz, 3MB L2 / 16MB L3), Ram: 16GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.3" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, 60Hz, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 7535HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.55GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 16GB (8GB Soldered + 8GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 660M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Free Dos<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 343.4 x 239.5 x 16.9-17.9 mm (13.52 x 9.51 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.59 kg (3.51 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15arp10-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15arp10-cosmic-blue/ideapad-slim-3-15arp10-cosmic-blue-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15ARP10 Ryzen 5 7535HS 15.3" WUXGA 16GB RAM Laptop Cosmic Blue</td>
+            <td class="price">73,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 7535HS (6C / 12T, 3.3 / 4.55GHz, 3MB L2 / 16MB L3), Ram: 16GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.3" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, 60Hz, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 7535HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.55GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 16GB (8GB Soldered + 8GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 660M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Free Dos<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Cosmic Blue<br/><b>&bull;</b> Dimensions: 343.4 x 239.5 x 16.9-17.9 mm (13.52 x 9.51 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.59 kg (3.51 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15arp10-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-15arp10-cosmic-blue/ideapad-slim-3-15arp10-cosmic-blue-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 15ARP10 Ryzen 5 7535HS 15.3" WUXGA Laptop Cosmic Blue With Backlit Keyboard</td>
+            <td class="price">73,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 5 7535HS (6C / 12T, 3.3 / 4.55GHz, 3MB L2 / 16MB L3), Ram: 16GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 15.3" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, 60Hz, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 5 7535HS<br/><b>&bull;</b> Generation: 7000 Series<br/><b>&bull;</b> Processor Frequency: Up to 4.55GHz<br/><b>&bull;</b> Processor Core: 6<br/><b>&bull;</b> Processor Thread: 12<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 15.3"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.7% AAR (active area ratio)<br/><b>&bull;</b> RAM: 16GB (8GB Soldered + 8GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 660M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Free Dos<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Cosmic Blue<br/><b>&bull;</b> Dimensions: 343.4 x 239.5 x 16.9-17.9 mm (13.52 x 9.51 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.59 kg (3.51 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-15arp10-laptop-cosmic-blue" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14ahp10/ideapad-slim-3-14ahp10-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14AHP10 Ryzen 7 8840HS 14" WUXGA AI Integrated Laptop</td>
+            <td class="price">93,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen 7 8840HS (8C / 16T, 3.3 / 5.1GHz, 8MB L2 / 16MB L3), Ram: 16GB DDR5-4800, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Privacy Shutter, Type-C, Wi-Fi 6, Bluetooth 5.3, Military Grade<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen 7 8840HS<br/><b>&bull;</b> Generation: 8000 Series<br/><b>&bull;</b> Processor Frequency: Up to 5.1GHz<br/><b>&bull;</b> Processor Core: 8<br/><b>&bull;</b> Processor Thread: 16<br/><b>&bull;</b> CPU Cache: 16MB L3<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC90.1% AAR (active area ratio)<br/><b>&bull;</b> RAM: 16GB (8GB Soldered + 8GB SODIMM)<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SODIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB SSD<br/><b>&bull;</b> Extra M.2 Slot: Two M.2 2242 PCIe® 4.0 x4 slots<br/><b>&bull;</b> Supported SSD Type: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Up to two drives, 2x M.2 SSDM.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: AMD Radeon 780M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p + IR<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x SD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 3 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Microsoft Pluton TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 50Wh<br/><b>&bull;</b> Adapter Type: 65W round tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Case Material: Aluminium (Top), PC-ABS (Bottom)Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantMil-Spec Test: MIL-STD-810H military test passed (21 test items)TÜV Rheinland Low Blue Light (Software Solution)<br/><b>&bull;</b> Warranty Details: 2 years International Limited Warranty (Battery 1 year).</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14ahp10-ryzen-7-8840hs-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-5-14akp10/ideapad-slim-5-14akp10-02-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 5 14AKP10 Ryzen AI 7 350 14" IPS Laptop</td>
+            <td class="price">135,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen AI 7 350 ((8C / 16T, Up to 5.0GHz), RAM: 32GB DDR5-5600MHz; Storage: 512GB SSD, Display: 14" WUXGA (1920x1200) OLED 400nits Glossy, Features: Backlit Keyboard, MIL-STD-810H, Copilot+ PC<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen AI 7 350<br/><b>&bull;</b> Processor Frequency: up to 5.0GHz<br/><b>&bull;</b> Processor Core: 8C<br/><b>&bull;</b> Processor Thread: 16T<br/><b>&bull;</b> CPU Cache: L2 Cache: 8MBL3 Cache: 16MB<br/><b>&bull;</b> NPU: Integrated AMD Ryzen AI, up to 50 TOPS<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: OLED<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: N/A<br/><b>&bull;</b> Display Features: 400nits Glossy, 100% DCI-P3, DisplayHDR True Black 500<br/><b>&bull;</b> RAM: 32GB2x 16GB<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Bus Speed: 5600Mhz<br/><b>&bull;</b> Max RAM Capacity: Up to 32GB<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: Up to two drives, 2x M.2 SSD• M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Storage Upgrade: Two M.2 slotsOne M.2 2242 PCIe 4.0 x4 slotOne M.2 2280 PCIe 4.0 x2 slot<br/><b>&bull;</b> Graphics Model: Integrated AMD Radeon 820M Graphics<br/><b>&bull;</b> Graphics Type: Shared<br/><b>&bull;</b> Keyboard Type: Backlit Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2, optimized with Dolby Audio<br/><b>&bull;</b> Microphone: 2x, Array<br/><b>&bull;</b> Audio Features: High Definition (HD) Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: 1x microSD card reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 2.1, up to 4K/60Hz<br/><b>&bull;</b> USB 3 Port: 1x USB-A (USB 5Gbps / USB 3.2 Gen 1)1x USB-A (USB 5Gbps / USB 3.2 Gen 1), Always On<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 2x USB-C (USB 10Gbps / USB 3.2 Gen 2), with USB PD 3.0 and DisplayPort 1.4<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone/microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 7, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: BT5.4<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: IR with Privacy Shutter, ToF Sensor<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Capacity: 60Wh<br/><b>&bull;</b> Adapter Type: 65W USB-C Slim (Wall-mount)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 313.4 x 222 x 16.9 mm (12.34 x 8.74 x 0.67 inches)<br/><b>&bull;</b> Weight: Around 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Aluminium (Top), Aluminium (Bottom)<br/><b>&bull;</b> Other Features: MIL-STD-810H military test passed (21 test items)Copilot+ PC<br/><b>&bull;</b> Warranty Details: 2-year Warranty (Battery & Adapter 1 Year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-5-14akp10-ryzen-ai-7-350-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-5-2-in-1-14akp10/ideapad-5-2-in-1-14akp10-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad 5 2-in-1 14AKP10 Ryzen AI 5 340 14" WUXGA Touch Laptop</td>
+            <td class="price">115,000৳</td>
+            <td class="specs-cell">Processor: AMD Ryzen AI 5 340 (16MB Cache, Up to 4.8GHz), RAM: 16GB LPDDR5x-7500MHz, Storage: 512GB PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS, 300nits Glossy, Features: Touchscreen, Wi-Fi 6, Backlit Keyboard, Dolby Atmos<br/><b>&bull;</b> Processor Brand: AMD<br/><b>&bull;</b> Processor Model: Ryzen AI 5 340<br/><b>&bull;</b> Processor Frequency: Up to 4.8GHz<br/><b>&bull;</b> Processor Core: 6C<br/><b>&bull;</b> Processor Thread: 12T<br/><b>&bull;</b> CPU Cache: 16MB<br/><b>&bull;</b> NPU: Integrated AMD Ryzen AI, up to 50 TOPS<br/><b>&bull;</b> Chipset Model: AMD SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Touch Screen: 10-point Multi-touch<br/><b>&bull;</b> Refresh Rate: 60Hz<br/><b>&bull;</b> Display Features: 300nits Glossy, 45% NTSC, TÜV Low Blue Light, Glass, Touch<br/><b>&bull;</b> RAM: 16GB Soldered<br/><b>&bull;</b> RAM Type: LPDDR5x-7500<br/><b>&bull;</b> Removable: Non-Removable<br/><b>&bull;</b> Total RAM Slot: 1<br/><b>&bull;</b> Max RAM Capacity: 16GB soldered memory, not upgradable<br/><b>&bull;</b> Storage Type: SSD<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Supported SSD Type: M.2 2242 PCIe 4.0x4 NVMe<br/><b>&bull;</b> Storage Upgrade: Not upgradable<br/><b>&bull;</b> Graphics Model: Integrated AMD Radeon 840M Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: FHD 1080p + IR with Privacy Shutter<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x, Array<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: N/A<br/><b>&bull;</b> USB 2 Port: 1x USB-A (USB 5Gbps / USB 3.2 Gen 1)1x USB-A (USB 5Gbps / USB 3.2 Gen 1), Always On<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 2x USB-C (USB 10Gbps / USB 3.2 Gen 2), with USB PD 3.0 and DisplayPort 1.4<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.3<br/><b>&bull;</b> Fingerprint Sensor: No<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Operating System: Windows 11 Home Single<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 57Wh<br/><b>&bull;</b> Adapter Type: 65W USB-C (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 313 x 227 x 17.5 mm (12.32 x 8.94 x 0.69 inches)<br/><b>&bull;</b> Weight: Starting at 1.6 kg (3.53 lbs)<br/><b>&bull;</b> Body Material: Aluminium (Top), PC-ABS + 40% GF (Bottom)<br/><b>&bull;</b> Part Number / MPN: 83KT002WLK<br/><b>&bull;</b> Other Features: Green Certifications:Carbon Neutral CertifiedENERGY STAR 9.0EPEAT Gold RegisteredErP Lot 6/26RoHS compliantMIL-STD-810H military test passed (21 test items)Other Certifications:TÜV Rheinland Low Blue Light (Hardware Solution)<br/><b>&bull;</b> Warranty Details: 2 Years International Limited Warranty (Battery 1 year)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-5-2-in-1-14akp10-touch-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/herobook/herobook-pro/herobook-pro-1-228x228.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi HeroBook Pro Intel Celeron N4020 14.1 inch Full HD Laptop with Windows 11</td>
+            <td class="price">29,900৳</td>
+            <td class="specs-cell">Intel Celeron Processor N4020 (4M Cache, 1.10 GHz up to 2.80 GHz), 8GB LPDDR4 RAM, 256GB SSD, 14.1 Inch(1920 x 1080) IPS Anti-Glare Display<br/><b>&bull;</b> Processor Brand: Intel<br/><b>&bull;</b> Processor Model: Celeron Processor N4020<br/><b>&bull;</b> Processor Frequency: 1.10 GHz up to 2.80 GHz<br/><b>&bull;</b> Processor Core: 2<br/><b>&bull;</b> Processor Thread: 2<br/><b>&bull;</b> CPU Cache: 4MB<br/><b>&bull;</b> Display Size: 14.1 Inch<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: FHD (1920 x 1080)<br/><b>&bull;</b> RAM: 8GB<br/><b>&bull;</b> RAM Type: LPDDR4<br/><b>&bull;</b> Storage Capacity: 256GB<br/><b>&bull;</b> Storage Upgrade: Up to 512GB<br/><b>&bull;</b> Graphics Model: Intel UHD Graphics 600<br/><b>&bull;</b> WebCam: 0.3MP<br/><b>&bull;</b> Card Reader: 1 x Micro SD reader<br/><b>&bull;</b> USB 2 Port: 1 x USB-A 2.0<br/><b>&bull;</b> USB 3 Port: 1 x USB-A 3.0<br/><b>&bull;</b> Headphone & Microphone Port: 1 x 3.5mm Headphone Jack<br/><b>&bull;</b> WiFi: 2.4G 802.11 b/g/n WiFi<br/><b>&bull;</b> Bluetooth: Yes<br/><b>&bull;</b> Adapter Type: 38Wh<br/><b>&bull;</b> Color: Grey<br/><b>&bull;</b> Dimensions: (332 x 214 x 21.3) mm<br/><b>&bull;</b> Weight: 1.39kg<br/><b>&bull;</b> Warranty Details: 2 years</td>
+            <td><a href="https://www.startech.com.bd/chuwi-herobook-pro-intel-celeron-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14irh10r/ideapad-slim-3-14irh10r-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14IRH10R Core 5 210H 14" WUXGA Laptop With FreeDOS</td>
+            <td class="price">81,000৳</td>
+            <td class="specs-cell">Processor: Intel Core 5 210H (12MB Cache, Up to 4.8GHz), Ram: 16GB DDR5-4800, Storage: 512GB M.2 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Privacy Shutter, Type-C, Wi-Fi 6, FreeDOS, Military Grade<br/><b>&bull;</b> Processor Brand: Intel<br/><b>&bull;</b> Processor Model: Core 5 210H<br/><b>&bull;</b> Generation: 14th Generation<br/><b>&bull;</b> Processor Frequency: P-core 2.2 / 4.8GHz, E-core 1.6 / 3.6GHz<br/><b>&bull;</b> Processor Core: 8C (4P + 4E)<br/><b>&bull;</b> Processor Thread: 12T<br/><b>&bull;</b> CPU Cache: 12MB<br/><b>&bull;</b> Chipset Model: Intel SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC<br/><b>&bull;</b> RAM: 8GB Soldered + 8GB SO-DIMM<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SO-DIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe SSD<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: Up to two drives, 2x M.2 SSD<br/><b>&bull;</b> Storage Upgrade: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: Intel Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar® surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p with Privacy Shutter<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x, Array Microphone<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: SD Card Reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 2 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.2<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Firmware TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: FreeDOS<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 60Wh<br/><b>&bull;</b> Adapter Type: 65W Round Tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)Case Material: Aluminium (Top), PC-ABS (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantOther Certifications:TÜV Rheinland Low Blue Light (Software Solution)Mil-Spec Test: MIL-STD-810H military test passed (21 test items)<br/><b>&bull;</b> Warranty Details: 02 years Limited Warranty (Terms & Conditions Apply As Per Lenovo)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14irh10r-laptop-with-freedos" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/ideapad-slim-3-14irh10r/ideapad-slim-3-14irh10r-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 14IRH10R Core 5 210H 14" WUXGA Laptop</td>
+            <td class="price">83,500৳</td>
+            <td class="specs-cell">Processor: Intel Core 5 210H (12MB Cache, Up to 4.8GHz), Ram: 16GB DDR5-4800, Storage: 512GB M.2 PCIe 4.0x4 NVMe SSD, Display: 14" WUXGA (1920x1200) IPS 300nits Anti-glare, 45% NTSC, Features: Privacy Shutter, Type-C, Wi-Fi 6, Military Grade<br/><b>&bull;</b> Processor Brand: Intel<br/><b>&bull;</b> Processor Model: Core 5 210H<br/><b>&bull;</b> Processor Frequency: P-core 2.2 / 4.8GHz, E-core 1.6 / 3.6GHz<br/><b>&bull;</b> Processor Core: 8C (4P + 4E)<br/><b>&bull;</b> Processor Thread: 12T<br/><b>&bull;</b> CPU Cache: 12MB<br/><b>&bull;</b> Chipset Model: Intel SoC Platform<br/><b>&bull;</b> Display Size: 14"<br/><b>&bull;</b> Display Type: IPS<br/><b>&bull;</b> Display Resolution: WUXGA (1920x1200)<br/><b>&bull;</b> Display Features: 300nits Anti-glare, 45% NTSC<br/><b>&bull;</b> RAM: 8GB Soldered + 8GB SO-DIMM<br/><b>&bull;</b> RAM Type: DDR5<br/><b>&bull;</b> Removable: Yes<br/><b>&bull;</b> Bus Speed: 4800 MHz<br/><b>&bull;</b> Total RAM Slot: 2<br/><b>&bull;</b> Max RAM Capacity: Up to 24GB (8GB soldered + 16GB SO-DIMM) DDR5-4800 offering<br/><b>&bull;</b> Storage Type: M.2 2242 PCIe 4.0x4 NVMe SSD<br/><b>&bull;</b> Storage Capacity: 512GB<br/><b>&bull;</b> Extra M.2 Slot: Yes<br/><b>&bull;</b> Supported SSD Type: Up to two drives, 2x M.2 SSD<br/><b>&bull;</b> Storage Upgrade: M.2 2242 SSD up to 1TB<br/><b>&bull;</b> Graphics Model: Intel Graphics<br/><b>&bull;</b> Graphics Memory: Shared<br/><b>&bull;</b> Graphics Type: Integrated<br/><b>&bull;</b> Keyboard Type: Non-backlit, English (EU)<br/><b>&bull;</b> TouchPad: Buttonless Mylar® surface multi-touch touchpad, supports Precision TouchPad (PTP), 75 x 120 mm (2.95 x 4.72 inches)<br/><b>&bull;</b> WebCam: HD 720p with Privacy Shutter<br/><b>&bull;</b> Speaker: Stereo speakers, 2W x2<br/><b>&bull;</b> Microphone: 2x, Array Microphone<br/><b>&bull;</b> Audio Features: Optimized with Dolby Audio<br/><b>&bull;</b> Optical Drive: N/A<br/><b>&bull;</b> Card Reader: SD Card Reader<br/><b>&bull;</b> HDMI Port: 1x HDMI 1.4<br/><b>&bull;</b> USB 2 Port: 2x USB-A (USB 5Gbps / USB 3.2 Gen 1)<br/><b>&bull;</b> USB Type-C / Thunderbolt Port: 1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with USB PD 3.0 and DisplayPort 1.2<br/><b>&bull;</b> Headphone & Microphone Port: 1x Headphone / microphone combo jack (3.5mm)<br/><b>&bull;</b> LAN: N/A<br/><b>&bull;</b> WiFi: Wi-Fi 6, 802.11ax 2x2<br/><b>&bull;</b> Bluetooth: Bluetooth 5.2<br/><b>&bull;</b> Fingerprint Sensor: N/A<br/><b>&bull;</b> Camera Privacy Shutter: Yes<br/><b>&bull;</b> Security Chip: Firmware TPM 2.0 Enabled<br/><b>&bull;</b> Operating System: Windows 11 Home Single Language, English<br/><b>&bull;</b> Battery Type: Integrated<br/><b>&bull;</b> Battery Capacity: 60Wh<br/><b>&bull;</b> Adapter Type: 65W Round Tip (3-pin)<br/><b>&bull;</b> Color: Luna Grey<br/><b>&bull;</b> Dimensions: 314.4 x 222.1 x 16.9-17.9 mm (12.38 x 8.74 x 0.67-0.70 inches)<br/><b>&bull;</b> Weight: Starting at 1.39 kg (3.06 lbs)<br/><b>&bull;</b> Body Material: Surface Treatment: Aluminium Stamping Anodized (Top), Texture (Bottom)Case Material: Aluminium (Top), PC-ABS (Bottom)<br/><b>&bull;</b> Other Features: Green Certifications: ErP Lot 6/26, RoHS compliantOther Certifications:TÜV Rheinland Low Blue Light (Software Solution)Mil-Spec Test: MIL-STD-810H military test passed (21 test items)<br/><b>&bull;</b> Warranty Details: 02 years Limited Warranty (Terms & Conditions Apply As Per Lenovo)</td>
+            <td><a href="https://www.startech.com.bd/lenovo-ideapad-slim-3-14irh10r-core-5-210h-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-startech">Star Tech</span></td>
+            <td><img src="https://www.startech.com.bd/image/cache/catalog/laptop/chuwi/gemibook-xpro/gemibook-xpro-01-228x228.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi GemiBook XPro Intel Celeron N100 14.1 inch Full HD Laptop</td>
+            <td class="price">34,000৳</td>
+            <td class="specs-cell">Intel Celeron N100 (4M Cache, 0.8GHz - 3.4GHz), 8GB DDR4 RAM, 256GB SSD, 14.1 Inch(1920 x 1080) IPS Anti-Glare Display<br/><b>&bull;</b> Processor Brand: Intel Celeron<br/><b>&bull;</b> Processor Model: Intel Celeron N100<br/><b>&bull;</b> Processor Frequency: 0.8GHz - 3.4GHz<br/><b>&bull;</b> Processor Core: 4<br/><b>&bull;</b> Processor Thread: 4<br/><b>&bull;</b> Display Size: 14.1 inch<br/><b>&bull;</b> Display Type: 16<br/><b>&bull;</b> Display Resolution: FHD (1920*1080)<br/><b>&bull;</b> RAM: 8GB<br/><b>&bull;</b> RAM Type: DDR4<br/><b>&bull;</b> Storage Type: M.2 2280 SSD expansion<br/><b>&bull;</b> Storage Capacity: 256GB<br/><b>&bull;</b> Storage Upgrade: Up to 1TB<br/><b>&bull;</b> Graphics Model: Intel UHD Graphics<br/><b>&bull;</b> WebCam: 2.0MP<br/><b>&bull;</b> Speaker: 4R/1.5W *2PCS<br/><b>&bull;</b> USB 2 Port: 1* USB-A 3.0<br/><b>&bull;</b> Headphone & Microphone Port: 3.5mm Jack<br/><b>&bull;</b> WiFi: 2.4G/5G, WiFi 6.802.11a/ac/b/g/n<br/><b>&bull;</b> Bluetooth: BT 5.2<br/><b>&bull;</b> Operating System: Windows 11 OS<br/><b>&bull;</b> Battery Capacity: 5000mAH<br/><b>&bull;</b> Adapter Type: 38Wh<br/><b>&bull;</b> Color: Gray<br/><b>&bull;</b> Dimensions: 310*229.5*20.6 (H)mm<br/><b>&bull;</b> Weight: about 1500g<br/><b>&bull;</b> Body Material: Metal (A/ D cover), Plastic (B/ C cover)<br/><b>&bull;</b> Warranty Details: 2 years</td>
+            <td><a href="https://www.startech.com.bd/chuwi-gemibook-xpro-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Aspire Lite AL15-52 Intel Core i3 1215U ...
+33.01.002.1079</td>
+            <td class="price">Tk 48,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/acer-aspire-lite-al15-52-intel-core-i3-1215u-8gb-ram-15.6-inch-steel-gray-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Aspire Lite AL15-52 12th Gen Intel Core ...
+33.01.002.1073</td>
+            <td class="price">Tk 51,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/acer-aspire-lite-al15-52-12th-gen-intel-core-i3-1215u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Aspire 3 A325-53 13th Gen Intel Core i3 ...
+33.01.002.1080</td>
+            <td class="price">Tk 53,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/acer-aspire-3-a325-53-13th-gen-intel-core-i3-1305u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F13MG 13th Gen Intel Core i3 13 ...
+33.01.033.1339</td>
+            <td class="price">Tk 54,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-15-f13mg-13th-gen-intel-core-i3-1315u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F13MG 13th Gen Intel Core i3 13 ...
+33.01.033.1340</td>
+            <td class="price">Tk 54,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-15-f13mg-13th-gen-intel-core-i3-1315u-8gb-ram-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 14 F13MG Intel Core i3 1315U 8GB R ...
+33.01.033.1344</td>
+            <td class="price">Tk 54,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-14-f13mg-intel-core-i3-1315u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Dell Inspiron 15 3530 13th Gen Intel Core i3 ...
+33.01.013.1732</td>
+            <td class="price">Tk 55,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/dell-inspiron-15-3530-13th-gen-intel-core-i3-1305u-8gb-ram-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Aspire 15 AS15-42 AMD Ryzen 5 7430U 8GB ...
+33.01.002.1093</td>
+            <td class="price">Tk 56,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/acer-aspire-15-as15-42-amd-ryzen-5-7430u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Smart Flairedge 13th Gen Intel Core i5 1335U ...
+33.01.523.06</td>
+            <td class="price">Tk 57,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/smart-flairedge-13th-gen-intel-core-i5-1335u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 14 F13MG 13th Gen Intel Core i5 13 ...
+33.01.033.1349</td>
+            <td class="price">Tk 65,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-14-f13mg-13th-gen-intel-core-i5-1334u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F13MG Intel Core i5 1334U 8GB R ...
+33.01.033.1351</td>
+            <td class="price">Tk 65,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-15-f13mg-intel-core-i5-1334u-15.6-inch-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F13MG Intel Core i5 1334U 8GB R ...
+33.01.033.1352</td>
+            <td class="price">Tk 65,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-15-f13mg-intel-core-i5-1334u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Aspire 3 A325-53 13th Gen Intel Core i5 ...
+33.01.002.1081</td>
+            <td class="price">Tk 66,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/acer-aspire-3-a325-53-13th-gen-intel-core-i5-1334u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Smart Flairedge Intel Core i7 1255U 8GB RAM 5 ...
+33.01.523.08</td>
+            <td class="price">Tk 66,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/smart-flairedge-intel-core-i7-1255u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 14 F13MG Intel Core i7 1355U 8GB R ...
+33.01.033.1342</td>
+            <td class="price">Tk 87,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-modern-14-f13mg-intel-core-i7-1355u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Thin 15 B13UC Intel Core i5 13420H 8GB RA ...
+33.02.033.1323</td>
+            <td class="price">Tk 89,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/msi-thin-15-b13uc-intel-core-i5-13420h-15.6-inch-display-cosmos-grey-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad 5 2 in 1 14IAL10 Series 2 Inte ...
+33.01.200.1395</td>
+            <td class="price">Tk 131,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/lenovo-ideapad-5-2-in-1-14ial10-series-2-intel-core-ultra-5-225h-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Yoga Slim 7 14IMH9 Intel Core Ultra 5 ...
+33.03.200.1454</td>
+            <td class="price">Tk 137,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/lenovo-yoga-slim-7-14imh9-intel-core-ultra-5-125h-16gb-ram-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad 5 2 in 1 14IAL10 Series 2 Inte ...
+33.01.200.1420</td>
+            <td class="price">Tk 145,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/lenovo-ideapad-5-2-in-1-14ial10-series-2-intel-core-ultra-7-255h-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Ryans</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS V16 V3607VU Series 2 Intel Core 7 240H 1 ...
+33.02.006.1977</td>
+            <td class="price">Tk 155,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ryans.com/asus-v16-v3607vu-series-2-intel-core-7-240h-16gb-ram-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Computer Village</span></td>
+            <td><img src="https://www.computervillage.com.bd/image/cache/catalog/Dahua/dahua-14-laptop-with-8gb-ddr4-ram-256gb-nvme-ssd-145x145.jpg.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">No Title</td>
+            <td class="price">37,000৳</td>
+            <td class="specs-cell">Processor: Intel N100, 3.40 GHz TF(Max)
+RAM: 8G DDR4, 3200MHz 
+Storage: 256GB NVMe SSD
+Display: 14″ FHD (1920×1080)</td>
+            <td><a href="https://www.computervillage.com.bd/laptop-notebook" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Raider%2018%20HX%20AI%20A2XWIG/1-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Raider 18 HX AI A2XWIG Intel Core Ultra 9 285HX RTX 5080 16GB Graphics 64GB(32*2) 6400MHz DDR5 RAM 4TB(2*2) NVME SSD 18 Inch UHD+ 120Hz Gaming Laptop</td>
+            <td class="price">৳629,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-raider-18-hx-ai-a2xwig-intel-core-ultra-9-285hx-rtx-5080-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Vector%2016%20HX%20AI%20A2XWIG/11-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Vector 16 HX AI A2XWIG Intel Core Ultra 9 275HX RTX 5080 16GB Graphics 16GB 6400MHz DDR5 RAM 1TB NVME Gen4 SSD 16 Inch QHD+ 240Hz Gaming Laptop</td>
+            <td class="price">৳449,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-vector-16-hx-ai-a2xwig-intel-core-ultra-9-275hx-rtx-5080-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Stealth%20A16%20AI+%20A3XVGG/1-250x250.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Stealth A16 AI+ A3XVGG Ryzen AI 9 HX 370 RTX 4070 8GB GDDR6 32GB LPDDR5x 2TB NVMe SSD 16inch QHD+ OLED 240Hz Gaming Laptop</td>
+            <td class="price">৳378,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-stealth-a16-ai-a3xvgg-ryzen-ai-9-hx-370-rtx-4070-8gb-gddr6-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Vector%2016%20HX%20AI%20A2XWIG/11-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Vector 16 HX AI A2XWHG Intel Core Ultra 9 275HX RTX 5070 TI 12GB Graphics 32GB(16*2) 6400MHz DDR5 RAM 1TB NVME Gen4 SSD 16 Inch QHD+ 240Hz Gaming Laptop</td>
+            <td class="price">৳349,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-vector-16-hx-ai-a2xwhg-intel-core-ultra-9-275hx-rtx-5070ti-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Creator%20A16%20AI+%20A3XVFG%20/Creator%20A16%20AI+%20A3XVFG%20Gaming%20Laptop%20copy-250x250w.jpg.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Creator A16 AI+ A3HVFG Ryzen AI 9 365 RTX 4060 GDDR6 8GB Graphics 32GB LPDDR5x 1TB NVMe SSD 16inch QHD+ OLED 240Hz Gaming Laptop</td>
+            <td class="price">৳299,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-creator-a16-ai-a3hvfg-ryzen-ai-9-365-rtx-4060-6gb-graphics-qhd-oled-240hz-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/Acer/predator-helios-neo-16s-ai-phn16-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Predator Helios Neo 16S AI Gaming Laptop – Intel Core Ultra 7 255HX, NVIDIA RTX 5060 8GB, 16GB RAM, 1TB SSD, 16" WQXGA OLED, Windows 11, Abyssal Black, RGB Keyboard</td>
+            <td class="price">৳279,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/laptops?product_id=5182" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/MSI%20Katana%2015%20HX%20B14WGK/1024%20(1)%20(1)-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Katana 15 HX B14WGK Intel Core i7 14th Gen-14650HX RTX 5070 8GB Graphics 16GB DDR5 RAM 15.6 Inch QHD 165Hz Gaming Laptop</td>
+            <td class="price">৳221,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/MSI-Katana-15-HX-B14WGK-Intel-Core-i7-14th-Gen-14650HX-RTX-5070-8GB-Graphics-16GB-DDR5-RAM-15.6-Inch-QHD-165Hz-Gaming-Laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Prestige%2014%20AI%20Evo%20C1MG/P14-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Prestige 13 AI+ Evo A2VMG Intel Core ultra 7 258V Intel Arc Graphics 140V 32GB LPDDR5x RAM 1TB NVMe GEN4 SSD 13inch OLED Laptop</td>
+            <td class="price">৳213,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-prestige-13-ai-evo-a2vmg-intel-core-ultra-7-258v-intel-arc-graphics-oled-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Prestige%2014%20AI%20Evo%20C1MG/P14-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Prestige 14 AI+ Evo C2VMG Intel Core ultra 7 258V Intel Arc Graphics 140v 32GB LPDDR5x RAM 1TB NVMe GEN4 SSD 14inch QHD+ 120Hz Laptop</td>
+            <td class="price">৳209,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-prestige-14-ai-evo-c2vmg-intel-core-ultra-7-258v-intel-arc-graphics-oled-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/MSI%20Katana%2015%20HX%20B14WGK/1024%20(1)%20(1)-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Katana 15 HX B14WFK Intel Core i7 14th Gen-14650HX RTX 5060 8GB Graphics 16GB DDR5 RAM 15.6 Inch QHD 165Hz Gaming Laptop</td>
+            <td class="price">৳188,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/MSI-Katana-15-HX-B14WFK-Intel-Core-i7-14th-Gen-14650HX-RTX-5060-8GB-Graphics-16GB-DDR5-RAM-15.6-Inch-QHD-165Hz-Gaming-Laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/MSI%20Katana%2015%20HX%20B14WGK/1024%20(1)%20(1)-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Katana 15 HX B14WEK Intel Core i7 14th Gen-14650HX RTX 5050 8GB Graphics 16GB (8G*2) DDR5 RAM 15.6 Inch QHD 165Hz Gaming Laptop</td>
+            <td class="price">৳168,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/MSI-Katana-15-HX-B14WEK-Intel-Core-i7-14th-Gen-14650HX-RTX-5050-8GB-Graphics-8GB*2-DDR5-RAM-15.6-Inch-QHD-165Hz-Gaming-Laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Cyborg%2015%20AI/c15AI-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Cyborg 15 B2RWEKG Intel Core 5 210H RTX 5050 GDDR7 8GB Graphics 16GB (8*2) DDR5 RAM 512GB NVMe SSD15.6 FHD 144Hz Gaming Laptop</td>
+            <td class="price">৳155,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-cyborg-15-b2rwekg-intel-core-5-210h-rtx-5050-gddr7-8gb-graphics-16gb-82-ddr5-ram-512gb-nvme-ssd156-fhd-144hz-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/VenturePro%2015%20A2RWEG/1024%20(2)-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI VenturePro 15 A2RWEG Intel Core 5 210H NVIDIA RTX 5050 8GB GDDR7 DDR5 2*8GB RAM 512GB Gen4 NVMe SSD 15.6 Inch FHD 144Hz Gaming LAPTOP</td>
+            <td class="price">৳148,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/laptops?product_id=5483" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Cyborg%2015%20AI/c15AI-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Cyborg 15 A13VE Intel Core i5 13th Gen-13420H RTX 4050 GDDR6 6GB Graphics 8GB DDR5 5200 MHz  RAM 512GB NVMe SSD15.6 FHD 144Hz Gaming Laptop</td>
+            <td class="price">৳115,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/laptops?product_id=5754" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/MSI/msi44-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 14 H D2RMG Intel Core 7 240H Intel Graphics 16 GB (8*2) 3200MHz RAM 512GB Gen4 NVMe SSD 14 Inch FHD+ IPS Platinum Black Laptop</td>
+            <td class="price">৳107,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-modern-14-h-d2rmg-intel-core-7-240h-intel-graphics-16-gb-3200mhz-ram-512gb-gen4-nvme-ssd-14-inch-fhd-ips-platinum-black-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/MSI%20Modern%2015%20F1MG%20Platinum%20Gray/Modern%2015%20F1MG%20CORE%207-250x250w.jpg.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F1MG Intel Core 7 150U Intel Graphics 8GB 3200MHz RAM 1TB Gen4 NVMe SSD 15.6 Inch FHD IPS urban silver Laptop</td>
+            <td class="price">৳102,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-modern-15-f1mg-intel-core-7-150u-intel-graphics-urban-silver-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/MSI%20Modern%2015%20F1MG%20Platinum%20Gray/Modern%2015%20F1MG%20CORE%207-250x250w.jpg.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F1MG Intel Core 7 150U Intel Graphics 8GB 3200MHz RAM 1TB Gen4 NVMe SSD 15.6 Inch FHD IPS Platinum Gray Laptop</td>
+            <td class="price">৳102,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-modern-15-f1mg-intel-core-7-150u-intel-graphics-platinum-gray-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Cyborg%2015%20AI/c15AI-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Cyborg 15 A13UC Intel Core i5 13th Gen-13420H RTX 3050 GDDR6 4GB Graphics 8GB DDR5 5200 MHz RAM  512GB NVMe SSD15.6 FHD 144Hz Gaming Laptop</td>
+            <td class="price">৳98,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-cyborg-15-a13uc-intel-core-i5-13th-gen-13420h-rtx-3050-gddr6-4gb-graphics-8gb-ddr5-5200-mhz-ram-512gb-nvme-ssd156-fhd-144hz-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Thin%2015%20B12UC/THIN%2015%20B13UCC-250x250w.png.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Thin 15 B13UC Intel Core i5 13420H RTX 3050 4GB GDDR6 8GB DDR4 RAM 512GB Gen4 NVMe SSD 15.6 Inch FHD 144Hz Gaming LAPTOP</td>
+            <td class="price">৳92,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-thin-15-b13uc-intel-core-i5-13420h-rtx-3050-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">UCC</span></td>
+            <td><img src="https://www.ucc.com.bd/image/cache/catalog/laptop/msi/Modern%2015%20F13MG/Modern%2015%20F13MG-01%20-%20Copy-250x250w.jpg.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">MSI Modern 15 F13MG  Intel Core i7 1355U Intel UHD Graphics 8GB 3200MHz RAM 512GB Gen4 NVMe SSD 15.6 Inch FHD IPS Urban Silver Laptop</td>
+            <td class="price">৳88,900</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.ucc.com.bd/msi-modern-15-f13mg-intel-core-i7-1355u-intel-uhd-graphics-urban-silver-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/G835LW-S9103W-3-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Strix SCAR 18 G835LX-SA087W Intel Core Ultra 9-275HX 64GB RAM 1TB SSD RTX 5090 18.0-inch 2.5K Gaming Copilot+ PC</td>
+            <td class="price">৳649,990.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-strix-scar-18-g835lx-sa087w-core-ultra-9-275hx-gaming-copilot-pc" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Strix%20SCAR%2018%20G835LW-SA036W%20Intel%20Core%20Ultra%209%20275HX%20Gaming%20Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Strix SCAR 18 G835LW-SA036W Intel Core Ultra 9 275HX 32GB RAM 2TB SSD RTX 5080 Graphics 18" 2.5K Display Gaming Laptop</td>
+            <td class="price">৳510,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-strix-scar-18-g835lw-sa036w-intel-core-ultra-9-275hx-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/G835LW-S9103W-3-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Strix SCAR 18 G835LW-S9103W Core Ultra 9 275HX 32GB RAM 1TB SSD RTX 5080 18.0-inch 2.5K Gaming Copilot+ PC</td>
+            <td class="price">৳487,990.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-strix-scar-18-g835lw-s9103w-core-ultra-9-275hx-gaming-copilot-pc" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Strix%20SCAR%2016%20G635LW-S5127W%20Intel%20Core%20Ultra%209%20275HX%20Gaming%20Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Strix SCAR 16 G635LW-S5127W Intel Core Ultra 9 275HX 32GB RAM 1TB SSD RTX 5080 16GB Graphics Gaming Copilot+ PC</td>
+            <td class="price">৳482,990.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-strix-scar-16-g635lw-s5127w-intel-core-ultra-9-275hx-gaming-copilot-pc" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83G00032IN-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo AI POWERED Legion 9i (9) (83G00031IN) 14th Gen Core i9 64GB RAM 2TB SSD RTX 4090 Gaming Laptop</td>
+            <td class="price">৳436,500.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-ai-powered-legion-9i-9-83g00031in-14th-gen-core-i9-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83F500BBIN-2-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Legion Pro 7i AI-Powered 16IAX10H (83F500BCIN) Intel Core Ultra 9 275HX 32GB RAM 1TB SSD RTX 5080 16.0-inch OLED Display Gaming Laptop</td>
+            <td class="price">৳422,500.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-legion-pro-7i-ai-powered-16iax10h-83f500bcin-core-ultra-9-275hx-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83G00032IN-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo AI POWERED Legion 9i (9) (83G00032IN) 14th Gen Core i9 64GB RAM 2TB SSD RTX 4080 Gaming Laptop</td>
+            <td class="price">৳406,500.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-ai-powered-legion-9i-9-83g00032in-14th-gen-core-i9-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/ASUS%20LAPTOP/ASUS-Zenbook-17-Fold-OLED--(UX9702)-12th-Gen-Core-i7-16GB-RAM-1TB-SSD-Laptop-5-170x170.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS Zenbook 17 Fold OLED  (UX9702AA-MD022W) 12th Gen Core i7 16GB RAM 1TB SSD Foldable Laptop</td>
+            <td class="price">৳399,990.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-zenbook-17-fold-oled-ux9702-12th-gen-core-i7-16gb-ram-1tb-ssd-foldable-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83KJ002WLK-6-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Yoga Book 9i 14IAH10 (83KJ002WLK) Core Ultra 9 285H 32GB RAM 1TB SSD 14.0-inch 2.8K Dual OLED Display AI Laptop</td>
+            <td class="price">৳391,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-yoga-book-9i-14iah10-83kj002wlk-core-ultra-9-285h-ai-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/Lenovo-Legion-PRO-7i-(8)-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Legion PRO 7i (8) (82WQ00BKLK) 13th Gen Core-i9 Gaming Laptop</td>
+            <td class="price">৳390,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-legion-pro-7i-8-82wq00bklk-13th-gen-core-i9-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Zephyrus%20G16%20GA605WI-QR135W%20Ryzen%20AI%209%20HX%2037%20Gaming%20Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Zephyrus G16 GA605WI-QR135W Ryzen AI 9 HX 37 32GB RAM 1TB SSD RTX 4070 Gaming Laptop</td>
+            <td class="price">৳389,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-zephyrus-g16-ga605wi-qr135w-ryzen-ai-9-hx-37-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Zephyrus%20G16%20GU605CR-QR156W%20Intel%20Core%20Ultra%209%20285H%20Gaming%20Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Zephyrus G16 GU605CR-QR156W Intel Core Ultra 9 285H 32GB RAM 1TB SSD RTX 5070 Ti 16" 2.5L OLED Display Gaming Laptop</td>
+            <td class="price">৳388,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-zephyrus-g16-gu605cr-qr156w-intel-core-ultra-9-285h-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/Lenovo-Yoga-Book-9i-(9)-(83FF002FIN)-Core-Ultra-7-155U-(M14)-Dual-OLED-Touch-Display-Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Yoga Book 9i (9) (83FF002XIN) Core Ultra 7-155U (M14) Dual OLED Touch Display Laptop</td>
+            <td class="price">৳371,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-yoga-book-9i-9-83ff002xin-core-ultra-7-155u-m14-dual-oled-touch-display-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83F500BBIN-2-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Legion Pro 7i AI-Powered 16IAX10H (83F500BBIN) Intel Core Ultra 9 275HX 32GB RAM 1TB SSD RTX 5070Ti 16.0-inch OLED Display Gaming Laptop</td>
+            <td class="price">৳357,500.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-legion-pro-7i-ai-powered-16iax10h-83f500bbin-core-ultra-9-275hx-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/ASUS%20LAPTOP/ProArt-Studiobook-16-OLED-H5600QM-L2252W-170x170.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus ProArt Studiobook Pro 16 OLED W7600H3A-L2061W Intel Core i7-11800H Laptop</td>
+            <td class="price">৳334,900.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-proart-studiobook-pro-16-oled-w7600h3a-l2061w-intel-core-i7-11800h-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Zephyrus%20G14%20GA403WP-QS039W%20Ryzen%20AI%209%20HX%20370%20Gaming%20Laptop%202-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Zephyrus G14 GA403WP-QS039W Ryzen AI 9 HX 370 32GB RAM 1TB SSD RTX 5070 Graphics 14" 3K OLED Display Gaming Laptop</td>
+            <td class="price">৳332,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-zephyrus-g14-ga403wp-qs039w-ryzen-ai-9-hx-370-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS%20ROG%20Strix%20G16%20G614FR-RV174W%20AMD%20Ryzen%209%209955HX3D%20Gamming%20Laptop-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Strix G16 G614FR-RV174W AMD Ryzen 9 9955HX3D 32GB RAM 1TB SSD RTX 5070 Ti 16" FHD+ Display Gaming Laptop</td>
+            <td class="price">৳332,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-strix-g16-g614fr-rv174w-amd-ryzen-9-9955hx3d-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/ASUS/ASUS-ROG-Zephyrus-G14-GA403UI-QS095W-Ryzen-9-8945HS-Gaming-Laptop-170x170.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS ROG Zephyrus G14 GA403UI-QS095W Ryzen 9 8945HS Gaming Laptop</td>
+            <td class="price">৳320,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-zephyrus-g14-ga403ui-qs095w-ryzen-9-8945hs-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/ASUS%20LAPTOP/ASUS-ROG-Flow-X13-GV301QC-4-170x170.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus ROG Flow X13 (Supernova Edition) GV301QE-K6058T Ryzen 9 Gaming Laptop</td>
+            <td class="price">৳315,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/asus-rog-flow-x13-supernova-edition-gv301qe-k6058t-ryzen-9-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Global Brand</span></td>
+            <td><img src="https://o1p6rxnc0f.tenbytecdn.com/image/cache/catalog/LAPTOP/LENOVO/83LY006XLK-2-170x170.webp" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Legion 5i 15IRX10 AI-Powered Gaming (83LY006XLK) 14th Gen Core i9-14900HX 32GB RAM 1TB SSD RTX 5070 15.1-inch OLED Gaming Laptop</td>
+            <td class="price">৳311,500.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.globalbrand.com.bd/laptop/lenovo-legion-5i-15irx10-ai-powered-83ly006xlk-14th-gen-core-i9-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Apple Gadgets</span></td>
+            <td><img src="/_next/image?url=https%3A%2F%2Fadminapi.applegadgetsbd.com%2Fstorage%2Fmedia%2Fmedium%2FLenovo-IdeaPad-Flex-5-16IAU7-a-8367.jpg&w=3840&q=100" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Flex 5 16IAU7 12th Gen Intel Core i7 1255U Integrated UHD Graphics 16" Touch Laptop</td>
+            <td class="price">৳ 90,000</td>
+            <td class="specs-cell">৳ 20,000 OFF</td>
+            <td><a href="None" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad Slim 3 Intel Core i5 13...</td>
+            <td class="price">Retail Price: ৳76,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-ideapad-slim-3-14irh-10-intel-core-i5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP ProBook Intel Core Ultra 7 155U 16G...</td>
+            <td class="price">Retail Price: ৳114,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-probook-14-440-g11-intel-core-ultra-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 14 Intel Core i5 1334U 8GB RAM 512G...</td>
+            <td class="price">Retail Price: ৳79,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-14-ep-0202nia-intel-core-i5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Probook Intel Core i5 1335U 8GB RAM...</td>
+            <td class="price">Retail Price: ৳81,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-pro-book-450-g10-intel-core-i5-1335u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus Vivobook Go AMD Ryzen 3 7320U 8GB...</td>
+            <td class="price">Retail Price: ৳53,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/asus-vivobook-go-e1504fa-amd-ryzen-3-7320u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Victus 15 Intel Core i7 13620H 16GB...</td>
+            <td class="price">Retail Price: ৳149,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-victus-15-fa2104tx-i7-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Acer Nitro Intel Core i5 13420H 16GB R...</td>
+            <td class="price">Retail Price: ৳121,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/acer-nitro-anv15-52-intel-core-i5-13420h-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo LOQ Intel Core i7 13650HX 16GB...</td>
+            <td class="price">Retail Price: ৳156,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-loq-15irx-9-intel-core-i7-13650hx-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo LOQ AMD Ryzen 7 250 16GB RAM 51...</td>
+            <td class="price">Retail Price: ৳160,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-loq-15ahp-10-amd-ryzen-7-250-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 200 Intel Core i3 1315U 8GB RAM 512...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-200-250-g10-intel-core-i3-1315-u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Probook Intel Core Ultra 7 155H 8GB...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-probook-440-g-11-intel-core-ultra-7-155h-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 200 Intel Core i5 1334U 16GB RAM 51...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-200-250-g-10-intel-core-i5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Elitebook Intel Core i7 1355U 16GB...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-elitebook-840-g10-intel-core-i7-1355u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 14 Intel Core i3 1315U 4GB RAM 512G...</td>
+            <td class="price">Retail Price: ৳52,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-14-ep0143nia-intel-core-i3-laptop-model" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Probook Intel Core Ultra 5 125U 8GB...</td>
+            <td class="price">Retail Price: ৳90,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-probook-460-g11-intel-core-ultra-5-125u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Elitebook Intel Core Ultra 5 125U 3...</td>
+            <td class="price">Retail Price: ৳139,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-elitebook-640-g11-intel-core-ultra-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo V14 Intel Core i7 13620H 8GB RA...</td>
+            <td class="price">Retail Price: ৳73,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-v14-g4-iru-intel-core-i7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus Vivobook 14 Flip Intel Core Ultra...</td>
+            <td class="price">Retail Price: ৳129,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/asus-vivobook-14-flip-tp3407sa-core-ultra-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo ThinkPad Intel Core Ultra 7 155...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-thinkpad-x1-carbon-gen-12-core-ultra-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Samsung Galaxy Book4 x360 Intel Core 7...</td>
+            <td class="price">Retail Price: ৳134,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/samsung-galaxy-book4-360-intel-core-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus Vivobook AMD Ryzen 7 7730U 8GB RA...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/asus-vivobook-m1502ya-amd-ryzen-7-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad 5 2 in 1 Intel Core Ult...</td>
+            <td class="price">Retail Price: ৳87,000
+
+Wholesale Price: ৳75,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-ideapad-5-2-in-1-14ial10-ultra-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo IdeaPad 5 2 in 1 Intel Core Ult...</td>
+            <td class="price">Retail Price: ৳109,000
+
+Wholesale Price: ৳96,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-ideapad-5-2-in-1-16ial10-intel-core-ultra-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 15 Intel Core i5 1334U 8GB RAM 512G...</td>
+            <td class="price">Retail Price: ৳65,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-15-fd0154wm-intel-core-i5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 15 AMD Ryzen 5 7520U 16GB RAM 512GB...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-15-fc0046nq-amd-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo LOQ Intel Core i5 12450HX 8GB R...</td>
+            <td class="price">Retail Price: ৳95,000
+
+Wholesale Price: ৳79,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-loq-15iax9e-intel-core-i5-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo V15 Core i5 13420H 16GB RAM 512...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-v15-g4-iru-core-i5-business-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Lenovo Ideapad 1 AMD Ryzen 5 7520U 16G...</td>
+            <td class="price">Up Coming</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/lenovo-ideapad-1-15amn7-amd-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 200 Intel Core i5 1334U 8GB RAM 512...</td>
+            <td class="price">Retail Price: ৳63,000</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/hp-250-g10-i5-dark-ash-silver-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">EIT</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Dell 15 Intel Core i5 1334U 8GB RAM 51...</td>
+            <td class="price">Retail Price: ৳72,500</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://www.eit.com.bd/dell-15-dc15250-intel-core-i5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">SmartBD</span></td>
+            <td><img src="https://via.placeholder.com/50" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">No Title</td>
+            <td class="price">৳155,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://smartbd.com/product-category/laptop/" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Computer Zone</span></td>
+            <td><img src="https://computerzone.com.bd/wp-content/uploads/2025/12/Apple-MacBook-Pro-A2141-16-inch-2019-E-450x450.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Apple MacBook Pro A2780 (M1, 2021), Apple M1 Pro Chip, 32GB RAM, 512GB SSD, 16-inch 4K Retina Display</td>
+            <td class="price">৳160,000.00</td>
+            <td class="specs-cell">N/A</td>
+            <td><a href="https://computerzone.com.bd/product-category/used-laptop/" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/vivobook-s14-m3407ha-01-500x500-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS Vivobook S14 M3407HA Ryzen 5 220 14" WUXGA Laptop</td>
+            <td class="price">104,900৳Ex Tax:104,900৳</td>
+            <td class="specs-cell">MPN: M3407HA-LY048WModel: Vivobook S14 M3407HAProcessor: AMD Ryzen 5 220 (22MB Cache, up to 4.9GHz, 6 cores, 12 Threads)RAM: 16GB DDR5, Storage: 1TB M.2 NVMe PCIe 4.0 SSDDisplay: 14.0" IPS WUXGA (1920x1200), 300nits BrightnessFeatures: Backlit Keyboard With CoPilot Key, Type-C, Built-in speaker</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-s14-m3407ha-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/cover-1761370105_cache_optimize-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS Vivobook Go 15 L1504FA-BQ2548W Ryzen 5 7520U 16GB RAM 512GB SSD 15.6-Inch FHD Laptop</td>
+            <td class="price">68,500৳Ex Tax:68,500৳</td>
+            <td class="specs-cell">AMD Ryzen 5 7520U16GB LPDDR5 RAM<br/><b>&bull;</b> 512GB SSD15.6-inch FHD DisplayAMD Radeon Graphics</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-go-15-l1504fa-bq2548w-ryzen-5-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/vivobook-go-15-l1504fa-03-500x50-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">ASUS Vivobook Go 15 L1504FA Ryzen 5 7520U 16GB RAM 15.6" FHD Laptop Mixed Black</td>
+            <td class="price">68,500৳Ex Tax:68,500৳</td>
+            <td class="specs-cell">Model: Vivobook Go 15 L1504FAProcessor: AMD Ryzen 5 7520U (6MB Cache, Up to 4.3 GHz)RAM: 16GB LPDDR5, Storage: 512GB SSDDisplay: 15.6" FHD (1920x1080)Features: Privacy Shutter, Type-C, Wi-Fi 6E</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-go-15-l1504fa-ryzen-5-16gb-ram-laptop-mixed-black" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/vivobook-16-x1605va-04-500x500__1_-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus VivoBook Go 15 OLED E1504FA Ryzen 3 7320U 15.6" FHD Laptop</td>
+            <td class="price">63,500৳Ex Tax:63,500৳</td>
+            <td class="specs-cell">MPN: E1504FA-L1245W/ E1504FA-L11250WModel: VivoBook Go 15 E1504FAProcessor: AMD Ryzen 3 7320U (6MB Cache up to 4.1 GHz)RAM: 8GB LPDDR5, Storage: 512GB SSDDisplay: 15.6" FHD (1920x1080)Features: Backlit Chiclet Keyboard, Type-C</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-go-15-oled-e1504fa-ryzen-3-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/vivobook-go-15-e1504fa-01-500x50-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus VivoBook Go 15 E1504FA Ryzen 5 7520U 15.6" FHD Laptop</td>
+            <td class="price">TBA</td>
+            <td class="specs-cell">MPN: E1504FA-BQ372WModel: VivoBook Go 15 E1504FAProcessor: AMD Ryzen 5 7520U (2.8 GHz up to 4.3 GHz)RAM: 16GB DDR5, Storage: 512GB SSDDisplay: 15.6" FHD (1920x1080)Features: Backlit Chiclet Keyboard, Type-C</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-go-15-e1504fa-ryzen-5-7520u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/ASUS/vivobook-16-x1605va-02-500x500-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Asus VivoBook Go 15 OLED E1504FA Ryzen 5 7520U 15.6" OLED Laptop</td>
+            <td class="price">TBA</td>
+            <td class="specs-cell">MPN: E1504FA-L1565WModel: VivoBook Go 15 OLED E1504FAProcessor: AMD Ryzen 5 7520U (6MB Cache, up to 4.3GHz)RAM: 16GB LPDDR5, Storage: 512GB M.2 NVMe PCIe SSDDisplay: 15.6" FHD (1920 x 1080) OLED, 16:9 aspect ratioFeatures: Backlit Keyboard, Fingerprint, US MIL-STD 810H Military-Grade</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/asus-vivobook-go-15-oled-e1504fa-ryzen-5-7520u-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/Chuwi/corebook-x-02-500x500-(1)-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi CoreBook X Core i3 12th Gen 14" 2K QHD Laptop</td>
+            <td class="price">51,750৳Ex Tax:51,750৳</td>
+            <td class="specs-cell">Model: CoreBook XProcessor: Intel Core i3-1220p (12M Cache, 1.5GHz - 4.4GHz)RAM: 16GB DDR4 Storage: 512GB M.2 2242 PCIe NVMe SSDDisplay: 14" QHD 2K (2160×1440) IPS DisplayFeatures: Backlit Keyboard, Wi-Fi 6, Bluetooth 5.2</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/chuwi-corebook-x-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/Chuwi/hi10-max-02-500x500-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi Hi10 Max 12GB RAM 512GB ROM 12.96" 3K Display Tablet</td>
+            <td class="price">44,700৳Ex Tax:44,700৳</td>
+            <td class="specs-cell">Model: Hi10 MaxDisplay: 12.96-inch, 3K (2880×1920)CPU: 12th Gen Intel N150, quad-core four threadsRAM: 12GB LPDDR5, Storage: 512GB SSDBattery: 4800mAh/36.48 Wh</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/chuwi-hi10-max-tablet" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/Chuwi/gemibook-plus-n150-01-500x500-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi GemiBook Plus Intel Celeron N150 15.6 inch Full HD Laptop</td>
+            <td class="price">TBA</td>
+            <td class="specs-cell">Model: GemiBook PlusProcessor: Intel Celeron N150 (4M Cache, 0.8GHz - 3.6GHz)RAM: 16GB LPDDR5 4800MHz, Storage: 512GB M.2 SSDDisplay: 15.6 Inch (1920 x 1080) IPS Anti-Glare DisplayFeatures: Chiclet Keyboard, WiFi6 802.11ax, Bluetooth 5.2</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/chuwi-gemibook-plus-n150-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/Chuwi/herobook-plus-004-500x500-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">Chuwi HeroBook Plus Intel N4020 15.6" Inch FHD Laptop</td>
+            <td class="price">TBA</td>
+            <td class="specs-cell">Model: HeroBook PlusDisplay : 15.6 Inch(1920 x 1080) IPS Anti-Glare DisplayProcessor: Intel Celeron N4020 (4M Cache, 1.10GHz - 2.80GHz)RAM: 8GB LPDDR4 RAMStorage: 256GB M.2SSD</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/chuwi-herobook-plus-intel-n4020-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/herobook-pro-1-500x500-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">CHUWI HEROBOOK PRO INTEL CELERON N4020 8GB RAM 256GB SSD 14.1 INCH FHD DISPLAY GREY LAPTOP</td>
+            <td class="price">29,900৳Ex Tax:29,900৳</td>
+            <td class="specs-cell">INTEL CELERON N4020 Processor14.1 INCH, FHD Display8GB RAM<br/><b>&bull;</b> 256GB SSDIntel UHD Graphics</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/chuwi-herobook-pro-intel-celeron-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP-Victus-Gaming-16-Core-i5-a-40-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP VICTUS 15-FA1657 Core i7 13620H NVIDIA RTX 4060 With 8GB Graphics 15.6" FHD Gaming Laptop</td>
+            <td class="price">143,000৳Ex Tax:143,000৳</td>
+            <td class="specs-cell">Model: HP VICTUS 15-FA1657Processor: Intel Core i7 13620HGraphic: NVIDIA® GeForce RTX™ 4060 8GB GDDR6RAM: 16GB DDR5-4800 SO-DIMM *2Storage: 512GB PCIe® 4.0 NVMe™ M.2 SSDDisplay: 15.6-inch, FHD,anti-glare display, Refresh Rate:144Hz</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-victus-15-fa1657-core-i7-13620h-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP_ENVY_x360_Ryzen_5_8GB_RAM_512__1_-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP ENVY x360 Ryzen 5 8GB RAM 512GB SSD 16" Touch Laptop</td>
+            <td class="price">95,000৳Ex Tax:95,000৳</td>
+            <td class="specs-cell">AMD Ryzen 5 8640HS (16MB Cache, Up to 4.9 GHz)8GB LPDDR5 RAM<br/><b>&bull;</b> 512GB M.2 NVMe SSDAMD Radeon Graphics<br/><b>&bull;</b> Backlit Keyboard16" WUXGA IPS LED 300nits Multi-touch DisplayGenuine Windows 11<br/><b>&bull;</b> MS Office 365 1-year Subscri...</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-envy-x360-ryzen-5-8gb-ram-512gb-ssd-16-touch-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP-Envy-x360-14-es1013dx-a-8965-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Envy x360 14-es1013dx Intel Core 5 120U Series 1 Intel® Arc™ Graphics 14" FHD Laptop</td>
+            <td class="price">72,000৳Ex Tax:72,000৳</td>
+            <td class="specs-cell">Model: HP Envy x360 14-es1013dxProcessor: Intel® Core™ 5 120U (E-Core Max 3.8GHz,P-Core Max 5GHz)Graphics: Intel® Arc™ GraphicsRAM:  8GB ON-BOARD DDR4-3200 MHzStorage: 512GB PCIe® NVMe™ M.2 SSDDisplay: 14″ FHD (1920 x 1080) IPS Multitouch-Enabled LED
+Display: 14″ FHD (1920 x 1080) IPS Multitouch-Enabled LED</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-envy-x360-14-es1013dx-intel-core-5-120u-fhd-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP-Victus-15-FA0033dx-a-3007-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP VICTUS 15-FA0033dx Core i5 12450H NVIDIA RTX 3050 4GB Graphics 15.6" FHD Gaming Laptop</td>
+            <td class="price">83,000৳Ex Tax:83,000৳</td>
+            <td class="specs-cell">Model: HP Victus 15 FA0033dxProcessor: Intel Core i5-12450HRam: 8GB DDR4 3200MHzStorage: 512GB PCIe® Gen4 NVMe™ TLC M.2 SSDGraphic: NVIDIA GeForce RTX 3050 4GB GDDR6 Laptop GPUDisplay: 15.6" FHD (1920 x 1080), IPS Panel, 144Hz 250 nits Brightness Display</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-victus-15-fa0033dx-15-6-fhd-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP-Victus-15-fb2082wm-a-2086-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP Victus 15-fb2082wm AMD Ryzen 5 8645HS APU NVIDIA GeForce RTX 4050 With 6GB Graphics 15.6" Gaming Laptop</td>
+            <td class="price">98,000৳Ex Tax:98,000৳</td>
+            <td class="specs-cell">Model: HP Victus 15-fb2082wmProcessor: AMD Ryzen™ 5 8645HS(Upto 5 GHz max boost clock,16 MB L3 cache)Graphics: NVIDIA® GeForce RTX™ 4050 Laptop GPU (6 GB GDDR6 dedicated)RAM: 8GB DDR5-5600 MHz RAM (1 x 8 GB)Storage: 512GB PCIe® Gen4 NVMe™ TLC M.2 SSDDisplay: 15.6″ 144Hz FHD (1920 x 1080) IPS LED Display , Anti-Glare 300 nits</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-victus-15-fb2082wm-amd-ryzen-5-8645hs-gaming-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/large-240-g10-core-i5-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 240 G10 Intel® Core™ i5 13th Gen 14 Inch FHD Display Laptop</td>
+            <td class="price">67,000৳Ex Tax:67,000৳</td>
+            <td class="specs-cell">Model: 240 G10Intel Core i5-1335U ProcessorIntel UHD Graphics(1 x 8 GB) 8 GB DDR4-2300 SDRAM512GB M.2 SSD</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-240-g10-intel-core-i5-13th-gen-14-inch-fhd-display-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/hp-240-g10-intel-core-i3-13th-ge-removebg-preview-250x250.png" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 240 G10 Intel Core i3 13th Gen 14 Inch HD Laptop</td>
+            <td class="price">50,000৳Ex Tax:50,000৳</td>
+            <td class="specs-cell">Laptop 240 G10Intel® Core™ i3-1315U (up to 4.5 GHz with Intel® Turbo Boost Technology, 10 MB L3 cache, 6 cores, 8 threads)8GB DDR4 3200MHz RAM512GB PCIe NVMe SSD14Inch HD DisplayBacklit keyboard</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-240-g10-intel-core-i3-13th-gen-14-inch-hd-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/products_2025/HP-250-G10-7653-(1)-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 250 G10 i5 1335U 13th gen Integrated Intel UHD Graphics 15.6" FHD Laptop</td>
+            <td class="price">63,500৳Ex Tax:63,500৳</td>
+            <td class="specs-cell">Model: HP 250 G10Processor: Intel Core i5 1335U / 1.3 GHzRam: 8GB/16 GB DDR4-3200 MHz RAMStorage: 512 GB PCIe® NVMe™ SSDGraphic: Integrated, Intel UHD GraphicsDisplay: 15.6″ diagonal, FHD (1920 x 1080), narrow bezel, anti-glare, 250 nits, 45% NTSC</td>
+            <td><a href="https://www.monarchit.com.bd/laptop/hp-250-g10-i5-1335u-13th-gen-fhd-laptop" target="_blank">Visit</a></td>
+        </tr>
+        
+        <tr>
+            <td><span class="badge badge-ryans">Monarch IT</span></td>
+            <td><img src="https://www.monarchit.com.bd/image/cache/catalog/HP/HP-250-G10-7653-250x250.jpg" height="50" style="border-radius:4px;"></td>
+            <td style="font-weight:500;">HP 250 G10 i3 1315u 13th gen Intel® Uhd Graphics 15.6" HD Laptop</td>
+            <td class="price">52,000৳Ex Tax:52,000৳</td>
+            <td class="specs-cell">Model: HP 250 G10Processor: Intel® Core™ i3 1315UGraphic: Intel UHD GraphicsRAM: 4GB|8GB DDR4 3200MhzStorage: 256GB |512GB NVMe PCIeDisplay: 15.6" HD 250 nits 45% NTSC</td>
+            <td><a href="https://www.monarchit.com.bd/laptop?product_id=2070" target="_blank">Visit</a></td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+
+    <!-- jQuery & DataTables JS -->
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            var table = $('#productsTable').DataTable({
+                dom: 'Bfrtip',
+                buttons: [
+                    'copyHtml5',
+                    'excelHtml5',
+                    'csvHtml5'
+                ],
+                pageLength: 25,
+                order: [[3, 'desc']]
+            });
+        });
+    </script>
+</body>
+</html>
